@@ -17,7 +17,7 @@
     * I would like the website to inform me that I failed to log in and repopulate the username field
       * So that I can attempt to log in again
 
-## Task Viewer
+## Feed
 * **View Tasks**: As a logged in user I want to be able to see a task feed that is populated with that day's tasks.
   * In the Task Viewer:
     * I will be able to see the task
