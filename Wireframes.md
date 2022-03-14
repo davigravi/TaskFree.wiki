@@ -1,7 +1,9 @@
 Dashboard
 
-![Homepage](https://user-images.githubusercontent.com/86549729/158277256-82bca49b-f371-437a-9406-fe99dcef881e.png)
+![Homepage (2)](https://user-images.githubusercontent.com/86549729/158277453-de7410bc-67f4-4e0e-8ecd-d128f7e5f08c.png)
+
 
 Lists page
-![List page](https://user-images.githubusercontent.com/86549729/158277275-3e23f66d-7b7f-4262-b004-f8c6000ff291.png)
+
+![List page (2)](https://user-images.githubusercontent.com/86549729/158277456-76c017af-7683-4517-92bb-dc3df48ed080.png)
 
