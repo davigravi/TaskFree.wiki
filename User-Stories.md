@@ -21,4 +21,16 @@
 * **View Tasks**: As a logged in user I want to be able to see a task feed that is populated with that day's tasks.
   * In the Task Viewer:
     * I will be able to see the task
-      * So later on, I can create tasks that go into the list.
+      * So later on, I can mark the task as complete. 
+* **Create Tasks**: As a logged in user I want to be able to create a task
+  * In the Task Viewer:
+    * I will be able to create a task
+      * So later on, I can keep track of tasks I need to get done for the day. 
+* **Edit Tasks**: As a logged in user I want to be able to edit a task.
+  * In the Task Viewer:
+    * I will be able to edit the task
+      * So later on, I can correct or update necessary information. 
+* **Delete Tasks**: As a logged in user I want to be able to delete a task.
+  * In the Task Viewer:
+    * I will be able to delete the task
+      * So later on, I have the option to remove a task that I no longer want to be on the site. 
