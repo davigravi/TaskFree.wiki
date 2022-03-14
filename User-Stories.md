@@ -19,18 +19,36 @@
 
 ## Feed
 * **View Tasks**: As a logged in user I want to be able to see a task feed that is populated with that day's tasks.
-  * In the Task Viewer:
+  * In the Feed:
     * I will be able to see the task
       * So later on, I can mark the task as complete. 
 * **Create Tasks**: As a logged in user I want to be able to create a task
-  * In the Task Viewer:
+  * In the Feed:
     * I will be able to create a task
       * So later on, I can keep track of tasks I need to get done for the day. 
 * **Edit Tasks**: As a logged in user I want to be able to edit a task.
-  * In the Task Viewer:
+  * In the Feed:
     * I will be able to edit the task
       * So later on, I can correct or update necessary information. 
 * **Delete Tasks**: As a logged in user I want to be able to delete a task.
-  * In the Task Viewer:
+  * In the Feed:
     * I will be able to delete the task
       * So later on, I have the option to remove a task that I no longer want to be on the site. 
+
+## Task/Lists Panel
+* **View Lists**: As a logged in user I want to be able to click on a list I have created to see all the related tasks for that list.
+  * In the Task/List Panel:
+    * I will be able to click and view a list
+      * So later on, I can see all the tasks I have and will complete for that list. 
+* **Create Lists**: As a logged in user I want to be able to create a new list so that I can better organize my tasks. 
+  * In the Task/List Panel:
+    * I will be able to click and create a list
+      * So later on, I can categorize my tasks based that list.  
+* **Delete Lists**: As a logged in user I want to be able to delete an existing list that I have previously created. 
+  * In the Task/List Panel:
+    * I will be able to click and delete a list
+      * So I have the option to remove a list I no longer need.  
+* **Edit Lists**: As a logged in user I want to be able to edit an existing list that I have previously created. 
+  * In the Task/List Panel:
+    * I will be able to click and edit the name of my list.
+      * So I can rename and reorganize a set of tasks.  
