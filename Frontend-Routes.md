@@ -17,5 +17,5 @@
 
 ## "/lists/:listId"
 
-- This displays the a specific list page with its related tasks
+- This displays a specific list page with all its related tasks
     - GET /lists/:listId
