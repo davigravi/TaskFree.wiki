@@ -14,3 +14,8 @@
 - This page displays sign up form with email, username, password, name
     - GET /signup
     - POST /signup
+
+## "/lists/:listId"
+
+- This displays the a specific list page with its related tasks
+    - GET /lists/:listId
