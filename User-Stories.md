@@ -21,7 +21,7 @@
 * **View Tasks**: As a logged in user I want to be able to see a task feed that is populated with that all my tasks.
   * In the Feed:
     * I will be able to see the task
-      * So later on, I can mark the task as complete. 
+      * So later on, I can look back on my tasks. 
 * **Create Tasks**: As a logged in user I want to be able to create a task
   * In the Feed:
     * I will be able to create a task
